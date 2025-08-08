@@ -1,0 +1,137 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #fff;
+  color: #333;
+  transition: background 0.3s, color 0.3s;
+}
+header {
+  background: #ff5722;
+  color: #fff;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.logo {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+nav {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+}
+#darkToggle {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+#hero {
+  height: 300px;
+  background: url('hero-bg.jpg') center/cover fixed no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+.parallax-content {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 1rem 2rem;
+  border-radius: 10px;
+}
+section {
+  padding: 2rem;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.menu-grid, .review-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.card, .review-card {
+  background: #f8f8f8;
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+}
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  max-width: 500px;
+  margin: auto;
+}
+input, textarea, button {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+button {
+  background: #ff5722;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #eee;
+  margin-top: 2rem;
+}
+
+/* DARK MODE */
+body.dark {
+  background-color: #111;
+  color: #eee;
+}
+body.dark header {
+  background: #333;
+}
+body.dark nav a,
+body.dark #darkToggle {
+  color: #ffcc00;
+}
+body.dark .card,
+body.dark .review-card {
+  background: #222;
+}
+body.dark input,
+body.dark textarea {
+  background: #333;
+  color: #fff;
+  border: 1px solid #555;
+}
+body.dark footer {
+  background: #1a1a1a;
+}
